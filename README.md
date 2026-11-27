@@ -42,8 +42,7 @@ NotificationService.cs
 Program.cs
 
 
-Диаграмма классов — см. `diagram.png` в корне репозитория.
-
+![Диаграмма классов](diagram.png)
 ## Демонстрация работы
 
 Скриншоты вывода консоли — см. папку `screenshots/`.
@@ -79,6 +78,7 @@ Program.cs
 git clone <URL-репозитория>
 cd NotificationService
 dotnet run
+```
 Требования: .NET 6 SDK или новее.
 
 Выводы
